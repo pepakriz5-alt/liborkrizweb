@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kontakt – Kňovice u Sedlčan | Libor Kříž</title>
+    <meta name="description" content="Máte zájem o vibrační dopravníky nebo automatizaci na míru? Kontaktujte nás. Sídlíme v Kňovicích u Sedlčan a rádi vám připravíme nezávaznou nabídku.">
+
+    <!-- Strukturovaná data pro lokální firmu (LocalBusiness) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Libor Kříž - Průmyslové systémy",
+      "image": "https://www.liborkriz.eu/image/image%20uvod/logo.webp",
+      "url": "https://www.liborkriz.eu",
+      "telephone": "+420604436973",
+      "email": "info@liborkriz.eu",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Kňovice 74",
+        "addressLocality": "Sedlčany",
+        "postalCode": "264 01",
+        "addressCountry": "CZ"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "07:00",
+        "closes": "15:30"
+      }
+    }
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.min.css">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="bg-gray-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <div id="spolecna-hlavicka"></div>
+
+    <!-- Úvodní pruh stránky podle oficiálního webu -->
+    <section class="uvod-pruh">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight">
+                Kontaktujte <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-industrial-accent">nás</span>
+            </h1>
+            <p class="uvod-txt">
+                Máte dotaz nebo zájem o nezávaznou nabídku? Ozvěte se nám, rádi vám poradíme.
+            </p>
+        </div>
+    </section>
+
+    <!-- Hlavní obsah podle oficiálního webu -->
+    <main class="kontakt-sekce">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="kontakt-layout">
+
+                <!-- Levý sloupec: Kontaktní údaje -->
+                <div class="kontakt-udaje">
+                    <h2>Kontaktní údaje</h2>
+
+                    <div class="udaj-item">
+                        <div class="udaj-ico"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <div class="udaj-nadpis">Sídlo firmy</div>
+                            <p class="udaj-txt">Libor Kříž<br>Kňovice 74<br>264 01 Sedlčany</p>
+                        </div>
+                    </div>
+
+                    <div class="udaj-item">
+                        <div class="udaj-ico"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <div class="udaj-nadpis">Telefon</div>
+                            <a href="tel:+420604436973" class="udaj-odkaz">+420 604 436 973</a>
+                        </div>
+                    </div>
+
+                    <div class="udaj-item">
+                        <div class="udaj-ico"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <div class="udaj-nadpis">E-mail</div>
+                            <a href="mailto:info@liborkriz.eu" class="udaj-odkaz">info@liborkriz.eu</a>
+                        </div>
+                    </div>
+
+                    <div class="udaj-item">
+                        <div class="udaj-ico"><i class="fa-regular fa-clock"></i></div>
+                        <div>
+                            <div class="udaj-nadpis">Pracovní doba</div>
+                            <p class="udaj-txt">Po–Pá 7:00–15:30</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pravý sloupec: Kontaktní formulář -->
+                <div class="kontakt-form-card">
+                    <h2>Napište nám zprávu</h2>
+                    <form action="https://forminit.com/f/jtl1yq635dd" method="POST" enctype="multipart/form-data" class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="jmeno" class="block text-sm font-semibold text-slate-700 mb-2">Jméno a příjmení *</label>
+                                <input type="text" id="jmeno" name="fi-sender-fullName" class="kontakt-input" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-semibold text-slate-700 mb-2">E-mail *</label>
+                                <input type="email" id="email" name="fi-sender-email" class="kontakt-input" required>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label for="telefon" class="block text-sm font-semibold text-slate-700 mb-2">Telefon *</label>
+                                <input type="tel" id="telefon" name="fi-text-telefon" class="kontakt-input" required>
+                            </div>
+                            <div>
+                                <label for="firma" class="block text-sm font-semibold text-slate-700 mb-2">Název firmy (nepovinné)</label>
+                                <input type="text" id="firma" name="fi-text-firma" class="kontakt-input">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="zprava" class="block text-sm font-semibold text-slate-700 mb-2">Vaše zpráva *</label>
+                            <textarea id="zprava" name="fi-text-message" rows="6" class="kontakt-input resize-none" required></textarea>
+                        </div>
+
+                        <div>
+                            <label for="priloha" class="block text-sm font-semibold text-slate-700 mb-2">Příloha (nepovinné) – výkres nebo fotka dílu</label>
+                            <input type="file" id="priloha" name="fi-file-priloha" class="w-full text-slate-500 file:mr-4 file:py-2.5 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-industrial-gray file:text-industrial-dark hover:file:bg-slate-200 transition-all cursor-pointer border border-slate-300 rounded-lg bg-white">
+                        </div>
+
+                        <p class="text-sm text-slate-500 pt-2">
+                            Pole označená * jsou povinná.
+                        </p>
+
+                        <div class="pt-2">
+                            <button type="submit" class="btn-official-submit">
+                                Odeslat zprávu
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+
+            <!-- Mapa s načtením po kliknutí (stejný princip jako na oficiálním webu) -->
+            <div class="mapa-pruh">
+                <svg class="mapa-backdrop" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                    <rect width="1200" height="420" fill="#e5ecd9"/>
+                    <path d="M0,120 Q280,90 540,165 T1200,140 L1200,420 L0,420 Z" fill="#dbe6cb"/>
+                    <path d="M680,0 Q760,180 920,240 T1200,320 L1200,0 Z" fill="#d3dfc2"/>
+                    <path d="M-20,290 C210,270 380,210 610,220 C840,230 980,150 1220,175" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+                    <path d="M-20,290 C210,270 380,210 610,220 C840,230 980,150 1220,175" fill="none" stroke="#fde68a" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M470,0 C510,120 560,180 610,220 C670,270 720,340 770,420" fill="none" stroke="#ffffff" stroke-width="7"/>
+                    <path d="M580,215 L635,195 L648,228 L592,245 Z" fill="#cbd5e1" opacity="0.7"/>
+                    <!-- Modrý špendlík u Kňovic -->
+                    <g transform="translate(610, 175)">
+                        <ellipse cx="0" cy="44" rx="14" ry="5" fill="#0f172a" opacity="0.22"/>
+                        <path d="M0,44 C-14,25 -22,12 -22,0 A22,22 0 1,1 22,0 C22,12 14,25 0,44 Z" fill="#2563eb"/>
+                        <circle cx="0" cy="0" r="8" fill="#ffffff"/>
+                    </g>
+                </svg>
+
+                <div class="mapa-nahled">
+                    <h3 class="text-xl font-bold text-industrial-dark mb-2">Kňovice 74, 264 01 Sedlčany</h3>
+                    <p class="text-sm text-slate-600 mb-6 leading-relaxed">
+                        Mapa se načte ze serveru Google až po kliknutí. Google si přitom může uložit cookies.
+                    </p>
+                    <button type="button"
+                            data-load-map="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2806.283764642197!2d14.400291712132942!3d49.689922041711945!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470b7a23c714a9cd%3A0x3202c3ac709b00a5!2sK%C5%88ovice%2074%2C%20264%2001%20K%C5%88ovice!5e1!3m2!1scs!2scz!4v1791455895953!5m2!1scs!2scz"
+                            class="btn-official-submit w-full mb-3">
+                        Zobrazit mapu
+                    </button>
+                    <a href="https://maps.google.com/?q=Kňovice+74,+264+01+Sedlčany" target="_blank" rel="noopener noreferrer" class="block text-center text-sm font-semibold text-industrial-accent hover:text-industrial-blue">
+                        Otevřít v Mapách Google
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Patička -->
+    <footer class="site-footer bg-slate-900 text-slate-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <a href="index.html" class="flex-shrink-0 flex items-center cursor-pointer">
+                        <img src="image/image logo/libor-kriz-logo-footer.svg" alt="Libor Kříž – vibrační technika" loading="lazy" class="h-14 w-auto">
+                    </a>
+                    <p class="text-sm mt-4">Specialisté na průmyslovou automatizaci, podávací systémy a přesnou orientaci dílů ve výrobních procesech.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Rychlé odkazy</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="hover:text-white transition-colors">Úvod</a></li>
+                        <li><a href="sluzby.html" class="hover:text-white transition-colors">Produkty</a></li>
+                        <li><a href="reference.html" class="hover:text-white transition-colors">Reference</a></li>
+                        <li><a href="kontakt.html" class="text-white transition-colors">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Kontakt</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li>
+                            <i class="fa-solid fa-envelope mr-2 text-industrial-accent"></i>
+                            <a href="mailto:info@liborkriz.eu" class="hover:text-white transition-colors">info@liborkriz.eu</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone mr-2 text-industrial-accent"></i>
+                            <a href="tel:+420604436973" class="text-lg text-white font-semibold hover:text-industrial-accent transition-colors">+420 604 436 973</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-location-dot mr-2 text-industrial-accent"></i>
+                            <a href="https://maps.google.com/?q=Kňovice+74,+264+01+Sedlčany" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">
+                                Kňovice 74, 264 01 Sedlčany
+                            </a>
+                        </li>
+                        <li class="pt-1 text-slate-400">IČ: 47062843 · DIČ: CZ7503281148</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-slate-800 text-sm text-center">
+                Všechna práva vyhrazena &copy;2026 Průmyslové systémy Libor Kříž.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/site-components.js"></script>
+</body>
+</html>
