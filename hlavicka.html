@@ -1,0 +1,60 @@
+<header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-20">
+            <div class="flex items-center">
+                <!-- Logo z obrázku -->
+                <a href="index.html" class="flex-shrink-0 flex items-center cursor-pointer">
+                    <img src="image/image uvod/logo.webp" alt="Logo naší firmy" class="h-14 w-auto">
+                </a>
+            </div>
+            <!-- Navigace -->
+            <nav class="hidden md:flex space-x-8 items-center">
+                <a href="index.html" class="text-slate-500 hover:text-industrial-accent px-3 py-2 text-sm font-semibold transition-colors">Úvod</a>
+                <div class="nav-dropdown">
+                    <a href="sluzby.html" class="nav-dropdown-trigger text-slate-500 hover:text-industrial-accent px-3 py-2 text-sm font-semibold transition-colors">
+                        <span>Produkty</span>
+                        <i class="fa-solid fa-chevron-down nav-dropdown-caret"></i>
+                    </a>
+                    <div class="nav-dropdown-menu" role="menu">
+                        <a href="sluzby.html" class="nav-dropdown-item nav-dropdown-overview" role="menuitem">
+                            <i class="fa-solid fa-table-cells-large"></i>
+                            <span>Přehled všech produktů</span>
+                        </a>
+                        <div class="nav-dropdown-divider"></div>
+                        <a href="kruhove-zasobniky.html" class="nav-dropdown-item" role="menuitem">Vibrační kruhové zásobníky</a>
+                        <a href="predzasobniky.html" class="nav-dropdown-item" role="menuitem">Předzásobníky</a>
+                        <a href="linearni-dopravniky.html" class="nav-dropdown-item" role="menuitem">Lineární vibrační dopravníky</a>
+                        <a href="flexi-feeder.html" class="nav-dropdown-item" role="menuitem">Flexi Feeder</a>
+                    </div>
+                </div>
+                <a href="reference.html" class="text-slate-500 hover:text-industrial-accent px-3 py-2 text-sm font-semibold transition-colors">Reference</a>
+                <a href="kontakt.html" class="bg-industrial-blue hover:bg-industrial-accent text-white px-5 py-2 rounded-md text-sm font-semibold transition-colors shadow-sm">Kontakt</a>
+            </nav>
+            <div class="flex items-center md:hidden">
+                <button id="mobile-menu-btn" type="button" aria-label="Otevřít menu" class="text-slate-500 hover:text-industrial-dark focus:outline-none cursor-pointer">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    <!-- Mobilní menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 p-4 space-y-2">
+        <a href="index.html" class="block text-slate-600 hover:text-industrial-accent px-3 py-2 text-sm font-semibold">Úvod</a>
+        <div class="mobile-nav-group">
+            <div class="mobile-nav-row">
+                <a href="sluzby.html" class="block text-slate-600 hover:text-industrial-accent px-3 py-2 text-sm font-semibold flex-grow">Produkty</a>
+                <button id="mobile-products-toggle" type="button" aria-label="Rozbalit nabídku produktů" aria-expanded="false" class="mobile-sub-toggle">
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+            </div>
+            <div id="mobile-products-sub" class="hidden mobile-sub-menu">
+                <a href="kruhove-zasobniky.html" class="mobile-sub-link">Vibrační kruhové zásobníky</a>
+                <a href="predzasobniky.html" class="mobile-sub-link">Předzásobníky</a>
+                <a href="linearni-dopravniky.html" class="mobile-sub-link">Lineární vibrační dopravníky</a>
+                <a href="flexi-feeder.html" class="mobile-sub-link">Flexi Feeder</a>
+            </div>
+        </div>
+        <a href="reference.html" class="block text-slate-600 hover:text-industrial-accent px-3 py-2 text-sm font-semibold">Reference</a>
+        <a href="kontakt.html" class="block bg-industrial-blue text-white px-4 py-2 rounded-md text-sm font-semibold text-center">Kontakt</a>
+    </div>
+</header>
